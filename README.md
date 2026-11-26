@@ -25,9 +25,6 @@ This project focuses on analyzing customer purchasing behaviour to identify shop
 4. Data Visualization
 5. Customer Behaviour Insights
 
-## Project Status
-In Progress 🚧
-
 ## Author
 Sushma Yadav
 
